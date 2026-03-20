@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <h2 class="logo">ShopEase</h2>
+  <input id="search" class="search" placeholder="Search products...">
+  <a href="cart.html" class="cart-link">Cart <span id="count">0</span></a>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <img src="./images/banner1.jpg" class="slide active">
+  <img src="./images/banner2.jpg" class="slide">
+  <img src="./images/banner3.jpg" class="slide">
+</div>
+
+<!-- LAYOUT -->
+<div class="layout">
+  <ul class="sidebar" id="categories">
+    <li>All</li>
+    <li>Phones</li>
+    <li>Fashion</li>
+    <li>Electronics</li>
+  </ul>
+
+  <div class="main">
+    <div class="grid" id="products"></div>
+  </div>
+</div>
+
+<div id="toast" class="toast">Added to cart</div>
+
+<script src="./js/product.js"></script>
+<script src="./js/app.js"></script>
+</body>
+</html>
